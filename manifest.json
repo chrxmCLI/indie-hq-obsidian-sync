@@ -1,0 +1,9 @@
+{
+  "id": "indie-hq-sync",
+  "name": "Indie HQ Sync",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Synchronize Obsidian notes and attachments directly with Indie HQ Docs over Tailscale.",
+  "author": "Indie HQ",
+  "isDesktopOnly": false
+}
